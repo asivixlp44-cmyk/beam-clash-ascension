@@ -1,0 +1,23 @@
+node_modules/
+client/dist/
+client/dist-qa/
+server/data/
+server/run.log
+server/err.log
+server/STATS_KEY.local.txt
+client/vite.log
+tests/shots/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+reference/*.mp4
+Reference/*.mp4
+Reference/**/*.mp4
+store-art/
+
+# the store covers (tests/covers.mjs makes them) are uploaded to Bloxity by hand: they are not part of the game
+covers/
+
+# dev screenshots (client/dev/shoot.mjs makes them)
+client/dev/shots/
